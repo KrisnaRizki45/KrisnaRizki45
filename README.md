@@ -36,8 +36,8 @@
 - 🎵 [TikTok](https://www.tiktok.com/@krisnarizkii)  
 
 ### 👨‍💻 Portfolio & Experiences
-- [Portfolio Website](https://myportfolio.com)  
-- [Resume](https://myportfolio.com)  
+- [Portfolio Website](https://krisnarizkid.netlify.app/)  
+- [Resume](https://krisnarizkid.netlify.app/cv.pdf)  
 
 ### ⚡ Fun fact
 - I am a fast learner, highly adaptable, and always excited to explore new things in technology 🚀  
